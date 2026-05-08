@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+openpyxl
+xlsxwriter
+sqlalchemy
+pytest
+jupyter
+notebook
+pyarrow
